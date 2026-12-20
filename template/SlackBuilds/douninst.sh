@@ -1,4 +1,4 @@
-PKGNAME="%PKFNAME%"
+PKGNAME="%PKGNAME%"
 
 if [ -x /usr/bin/install-info -a -r usr/info/dir ]; then
   for logfile in var/lib/pkgtools/packages/${PKGNAME}-*; do
